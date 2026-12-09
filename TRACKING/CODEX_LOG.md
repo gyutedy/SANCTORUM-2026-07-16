@@ -33,3 +33,24 @@
 
 ### Verdict
 `check_codex.py` → voir sortie du Rite VI. Objectif : PASS total sur F01/F02/F03.
+
+---
+
+## 2026-12-09 (bis) — Ajout sous-frégates Gemini + frégate de contrôle
+
+Suite à revue opérateur : chaque frégate porte désormais **deux versions** du skill, et le
+projet a une frégate de contrôle 24/7.
+
+### Sous-frégates Gemini (format Gemini Chat)
+- `F01_DOMINION/f01-dominion-gemini/` (SKILL.md + references/CONTRAT_TTS.md, CHECKLIST_EXECUTION.md)
+- `F02_CELESTIAN/f02-celestian-gemini/` (SKILL.md + references/CONTRAT_PRESETS.md, CHAINE_DSP.md)
+- `F03_SERAPHIM/f03-seraphim-gemini/` (SKILL.md + references/CONTRAT_DIRECTIVES.md, ROLES_TIMELINE.md)
+- `SHARED/tyranide/tyranide-gemini/` (SKILL.md + references/INFRA_CONTRAT.md)
+
+### Frégate de contrôle
+- `F00_MASTER_OF_WATCH/` : SKILL.md + REFERENCE.md + CODEBASE/master_commands.py
+  (commandes `/dominion`, `/celestian`, `/seraphim`, `/mix` adaptées à SANCTORUM) +
+  `f00-master-of-watch-gemini/`. Code bot copié de MURUS, commandes adaptées au projet.
+
+### Verdict
+`check_codex.py` (durci : exige sous-frégate Gemini + F00_MASTER_OF_WATCH) → **PASS total**.
