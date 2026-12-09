@@ -14,6 +14,11 @@ Le bot de contrôle est **copié de MURUS** (`modal_bot_web.py`, `telegram_trans
 | `bot_state.py` | copié MURUS | état persistant (Modal Dict) |
 | `deploy_all.py` | copié MURUS | déploiement complet de la flotte |
 
+## Bot PROPRE à ce projet
+Ce bot est **dédié à SANCTORUM** : son propre `TELEGRAM_BOT_TOKEN`, son `@pseudo`, son
+secret Modal nommé (`sanctorum-telegram`). **Jamais** partagé avec MURUS ni un autre projet
+(deux projets sur le même token = conflit HTTP 409).
+
 ## Déploiement
 1. `python deploy_all.py` (déploie bot web + services + pose le webhook Telegram).
 2. Secrets : secret Modal nommé (`TELEGRAM_BOT_TOKEN`, `TELEGRAM_ALLOWED_USER_ID`,
